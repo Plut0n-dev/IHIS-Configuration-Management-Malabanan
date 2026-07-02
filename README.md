@@ -1,1 +1,2 @@
-# IHIS-Configuration-Management-Malabanan
+# IHIS-Configuration-Management-Demo
+Configuration Management demonstration for Integrated Hospital Information System
